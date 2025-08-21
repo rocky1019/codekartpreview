@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About CodeKart - India’s Code & Template Marketplace</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/codekart-removebg-preview.png">
+  <style>
+    /* ===== Reset ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: "Poppins", sans-serif; background: #F7F9FC; color: #1A1A1A; line-height: 1.6; }
+
+    /* ===== Navbar ===== */
+    .navbar {
+      background: #ffffff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      border-bottom: 1px solid #e5e5e5;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    #codekart-logo { display: flex; align-items: center; gap: 12px; font-size: 1.6rem; font-weight: bold; color: orange; }
+    #codekart-logo img { height: 45px; width: auto; }
+    .navbar ul { list-style: none; display: flex; gap: 1.5rem; }
+    .navbar ul li a { text-decoration: none; color: #1A1A1A; font-weight: 500; transition: 0.3s; }
+    .navbar ul li a:hover, .navbar ul li a.active { color: #4ECDC4; }
+    .navbar .btn { padding: 0.5rem 1rem; border-radius: 8px; background: #FF6B6B; color: #fff !important; font-weight: 600; }
+    .navbar .btn:hover { background: #e85a5a; }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      text-align: center;
+      padding: 5rem 2rem;
+      background: linear-gradient(135deg, #FF6B6B, #FFD93D);
+      color: #fff;
+      border-radius: 40px;
+    }
+    .hero h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
+
+    /* ===== About Section ===== */
+    #about-section {
+      max-width: 1000px;
+      margin: 4rem auto;
+      padding: 0 2rem;
+      text-align: center;
+    }
+    #about-section h2 { font-size: 2.2rem; margin-bottom: 2rem; color: #FF6B6B; }
+    #about-section p { font-size: 1.1rem; margin-bottom: 1.5rem; color: #6C757D; }
+
+    /* ===== Team / Mission Grid ===== */
+    .about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem; }
+    .about-card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+    .about-card:hover { transform: translateY(-5px); }
+    .about-card h3 { color: #4ECDC4; margin-bottom: 0.5rem; }
+    .about-card p { color: #6C757D; font-size: 0.95rem; }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #ffffff;
+      border-top: 1px solid #e5e5e5;
+      color: #6C757D;
+      font-size: 0.9rem;
+    }
+
+    /* ===== Mobile ===== */
+    @media(max-width:768px){
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      #about-section { padding: 0 1rem; }
+    }
+    @media(max-width:480px){
+      .hero h1 { font-size: 1.6rem; }
+      .hero p { font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div id="codekart-logo">
+    <img src="assets/images/codekart-removebg-preview.png" alt="CodeKart Logo">
+    <span>CodeKart</span>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Explore</a></li>
+      <li><a href="sell.html">Sell</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="btn">Login</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>About CodeKart</h1>
+  <p>Your homegrown Indian marketplace for buying & selling templates, scripts, and web projects.</p>
+</section>
+
+<!-- About / Mission -->
+<section id="about-section">
+  <h2>Our Mission</h2>
+  <p>To empower Indian developers by providing a platform to sell their code, earn in INR, and grow their projects without international payout hassles.</p>
+
+  <div class="about-grid">
+    <div class="about-card">
+      <h3>🇮🇳 Made for India</h3>
+      <p>UPI, Paytm, PhonePe, and bank transfers integrated directly for smooth local payments.</p>
+    </div>
+    <div class="about-card">
+      <h3>🚀 Quick Uploads</h3>
+      <p>Upload your templates in minutes and start earning immediately.</p>
+    </div>
+    <div class="about-card">
+      <h3>💡 Developer Friendly</h3>
+      <p>All features designed keeping Indian developers’ needs in mind.</p>
+    </div>
+    <div class="about-card">
+      <h3>🌐 Community</h3>
+      <p>Join a network of creators and buyers from across India.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025 CodeKart. Made with ❤️ in India.</p>
+</footer>
+
+</body>
+</html>

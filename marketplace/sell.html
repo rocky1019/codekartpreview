@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Your Templates - CodeKart</title>
+  <link rel="stylesheet" href="assets/style/sell.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/codekart-removebg-preview.png">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="sell-navbar">
+  <div id="sell-logo">
+    <img src="assets/images/codekart-removebg-preview.png" alt="CodeKart Logo">
+    <span>CodeKart</span>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Explore</a></li>
+      <li><a href="sell.html" class="active">Sell</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="btn">Login</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="sell-hero">
+  <h1>Start Selling Your Templates Today 🇮🇳</h1>
+  <p>Reach thousands of Indian developers and get paid via UPI, Paytm, PhonePe, or direct bank transfers.</p>
+</section>
+
+<!-- Seller Form Section -->
+<section id="sell-form-section">
+  <h2>Upload Your Code</h2>
+  <form id="sell-form">
+    <div class="form-group">
+      <label for="product-name">Template/Project Name</label>
+      <input type="text" id="product-name" placeholder="E.g., Portfolio Website" required>
+    </div>
+    <div class="form-group">
+      <label for="product-type">Type</label>
+      <select id="product-type" required>
+        <option value="">Select Type</option>
+        <option value="website">Website</option>
+        <option value="app">App</option>
+        <option value="script">Script</option>
+        <option value="ui-kit">UI Kit</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="product-description">Description</label>
+      <textarea id="product-description" rows="4" placeholder="Short description of your template..." required></textarea>
+    </div>
+    <div class="form-group">
+      <label for="product-price">Price (₹)</label>
+      <input type="number" id="product-price" placeholder="E.g., 499" required>
+    </div>
+    <div class="form-group">
+      <label for="product-file">Upload File</label>
+      <input type="file" id="product-file" required>
+    </div>
+    <button type="submit" class="btn">Submit</button>
+  </form>
+</section>
+
+<!-- CTA -->
+<section id="sell-cta">
+  <h2>Need Help?</h2>
+  <p>Reach out to our support team if you face any issues while selling your template.</p>
+  <a href="contact.html" class="btn">Contact Support</a>
+</section>
+
+<!-- Footer -->
+<footer id="sell-footer">
+  <p>© 2025 CodeKart. Made with ❤️ in India.</p>
+</footer>
+
+</body>
+</html>
